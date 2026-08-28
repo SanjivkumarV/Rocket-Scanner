@@ -1,0 +1,13 @@
+admin
+login
+api
+dashboard
+wp-admin
+wp-login.php
+admin.php
+robots.txt
+sitemap.xml
+.env
+.git
+config.php
+backup.zip
